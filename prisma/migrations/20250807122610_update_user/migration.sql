@@ -1,0 +1,6 @@
+-- CreateEnum
+CREATE TYPE "ProfileSetupStep" AS ENUM ('ADDITIONAL_INFO', 'SOCIAL_PROFILES', 'TALENTS', 'BANK_ACCOUNT', 'MOBILE_FINANCIAL_SERVICE');
+
+-- AlterTable
+ALTER TABLE "users" ADD COLUMN     "isProfileSetupComplete" BOOLEAN NOT NULL DEFAULT false,
+ADD COLUMN     "profileSetupStep" "ProfileSetupStep" NOT NULL DEFAULT 'ADDITIONAL_INFO';

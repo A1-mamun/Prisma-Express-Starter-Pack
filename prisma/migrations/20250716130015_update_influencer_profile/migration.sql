@@ -1,3 +1,0 @@
--- AlterTable
-ALTER TABLE "influencer_profiles" ADD COLUMN     "balance" DOUBLE PRECISION NOT NULL DEFAULT 0.0,
-ADD COLUMN     "withdrawn" DOUBLE PRECISION NOT NULL DEFAULT 0.0;
